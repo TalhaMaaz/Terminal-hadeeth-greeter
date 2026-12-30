@@ -3,8 +3,8 @@ import random
 import os
 import glob
 
-# 1. Setup the folder path
-folder_path = os.path.expanduser("/home/photon/Documents/code/hadeeth_project")
+# 1. The JSON files sit next to this script
+folder_path = os.path.dirname(os.path.abspath(__file__))
 # We look for all .json files in that folder
 json_files = glob.glob(os.path.join(folder_path, "*.json"))
 
@@ -42,4 +42,4 @@ if all_hadiths:
     # Print ONLY the English text followed by the source file
     print(f"{source_file.replace('40.json', '').upper()}\n{text}\n")
 else:
-    print("No Hadiths found. Make sure your JSON files are in ~/hadith_project")
+    print("No Hadiths found. Make sure the JSON files are next to get_hadeeth.py.")

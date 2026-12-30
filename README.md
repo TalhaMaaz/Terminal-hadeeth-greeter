@@ -50,3 +50,7 @@ Reload your terminal configuration:
 source ~/.zshrc  # or source ~/.bashrc
 
 ```
+
+## License
+
+The code is under the [MIT License](LICENSE). It does not cover the hadith collections in the JSON files.
